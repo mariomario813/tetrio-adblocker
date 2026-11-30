@@ -2,19 +2,6 @@
 
 Blocks TETR.IO Desktop's in-game/menu ads without modifying the game files, using a Chromium launch flag that makes the ad networks' hostnames fail to resolve.
 
-## Files
-
-- `block-tetrio-ads.cmd` — double-click wrapper.
-- `block-tetrio-ads.ps1` — the actual script.
-
-Keep both files in the same folder.
-
-## Requirements
-
-- Windows 10/11 with TETR.IO Desktop installed.
-- PowerShell 5.1 (already included with Windows).
-- No admin rights required.
-
 ## Apply
 
 1. Install TETR.IO Desktop and launch it once (this registers the `tetrio://` protocol handler).
@@ -58,8 +45,3 @@ powershell -ExecutionPolicy Bypass -File .\block-tetrio-ads.ps1 -Uninstall
 
 This removes the flag from all shortcuts and restores the original protocol handler command.
 
-## Troubleshooting
-
-- **"TETR.IO.exe not found"** — install TETR.IO Desktop first, then run the script again.
-- **Windows SmartScreen warning** — right-click the `.cmd` file, choose *Properties*, check *Unblock*, then Apply.
-- **Ads still appear** — make sure you launched from a patched shortcut and that no older TETR.IO process is still running.
