@@ -5,9 +5,7 @@ Blocks TETR.IO Desktop's in-game/menu ads without modifying the game files, usin
 ## Apply
 
 1. Install TETR.IO Desktop and launch it once (this registers the `tetrio://` protocol handler).
-2. Copy both files above to a folder on the new PC.
-3. Double-click `block-tetrio-ads.cmd`.
-4. Read the output and press any key to close.
+2. Extract repo files, then double-click `block-tetrio-ads.cmd`.
 
 Or, from PowerShell:
 
